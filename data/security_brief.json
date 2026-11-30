@@ -1,21 +1,20 @@
 {
-  "status": "NORMAL",
-  "status_detail": "Activity 86% below average",
-  "color": "green",
-  "analysis_week": "2026-10-25 to 2026-10-31",
-  "data_as_of": "2026-11-23",
+  "status": "ELEVATED",
+  "status_detail": "Activity 40% above average",
+  "color": "amber",
+  "analysis_week": "2026-11-01 to 2026-11-07",
+  "data_as_of": "2026-11-30",
   "data_source": "LAPD NIBRS (k7nn-b2ep)",
-  "brief_text": "**SECURITY BRIEF \u2014 Week of Oct 25\u2013Oct 31**\n*(Data updated Nov 23 \u2014 typical 21-day reporting delay)*\n\n**Status:** NORMAL \u2014 Activity 86% below average\n3 property incidents in Hollywood Division this week.\n\n**Incident Breakdown:**\n\u2022 Vehicle Security: 1 incidents (33%)\n\u2022 Residential Security: 1 incidents (33%)\n\u2022 Other Property: 1 incidents (33%)\n\nTracking 82% below same week last year (3 vs 17).",
-  "updated_at": "2026-11-23T19:02:55.252694",
+  "brief_text": "**SECURITY BRIEF \u2014 Week of Nov 01\u2013Nov 07**\n*(Data updated Nov 30 \u2014 typical 21-day reporting delay)*\n\n**Status:** ELEVATED \u2014 Activity 40% above average\n14 property incidents in Hollywood Division this week.\n\n**Incident Breakdown:**\n\u2022 Vehicle Security: 7 incidents (50%)\n\u2022 Other Property: 7 incidents (50%)\n\nTracking 75% above same week last year (14 vs 8).\nPatterns detected: Other Property (3 in 72h); Vehicle Security (4 in 72h).",
+  "updated_at": "2026-11-30T20:01:14.493914",
   "stats": {
-    "total": 3,
-    "wow_change": -86.4,
-    "yoy_change": -82.4,
+    "total": 14,
+    "wow_change": 40.0,
+    "yoy_change": 75.0,
     "yoy_available": true,
     "type_breakdown": {
-      "Residential Security": 1,
-      "Vehicle Security": 1,
-      "Other Property": 1
+      "Other Property": 7,
+      "Vehicle Security": 7
     }
   }
 }
